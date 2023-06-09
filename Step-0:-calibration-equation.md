@@ -15,4 +15,11 @@ Each raster was cropped to a 350 x 264 sub-raster to exclude the temperature log
 ![Fig2](https://github.com/monviso/Thermal-map-from-low-cost-UAV-camera/assets/58711375/042a8cc1-59e6-40bc-a406-30a452995370)
 
 
-The "rad_cal.csv" file include all the data used to produce the calibration equation for DJI M2ED. Must be underlined the importance of a crosscalibration between water bath temperatures and logger temperatures.
+The "rad_cal.csv" file include all the data used to produce the calibration equation for DJI M2ED. Must be underlined the importance of a crosscalibration between water bath temperatures and logger temperatures. The radiometric calibration equation is easily produced through a linear regression here (see the "RC_map.r")
+
+`model<-read.csv("~/rad_cal.csv")
+
+#build RC equation
+RC<-lm(bath~gray,data = model)
+`
+consider to explore more flexible modelling frameworks (e.g., GAM in "mgcv" package) if a simple lm is not satisfactory...
