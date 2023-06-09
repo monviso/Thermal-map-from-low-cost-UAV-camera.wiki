@@ -1,0 +1,3 @@
+Each non-radiometric thermal senor need ad-hoc calibration equation to convert thermal images Digital Number (DN) into actual values of temperature. Each platform can have its own peculiarity in the thermal image output format: they can be .jpg images in RGB colour palette (as for the DJI M2ED), grayscale values or .tif images with arbitrary DN (depending on camera manufacturer). Contact me for any data format you would have implemented!
+
+The denomination of "0" to this step is due to the fact that, **following our procedure**, it must be performed just once, in easy lab condition, without the necessity of in-filed calibration operations. 
