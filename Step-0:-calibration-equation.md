@@ -2,11 +2,11 @@ Each non-radiometric thermal senor need ad-hoc calibration equation to convert t
 
 The denomination of "0" to this step is due to the fact that, **following our procedure**, it must be performed just once, in easy lab condition, without the necessity of in-filed calibration operations. Meaning that the calibration equation is valid for that camera regardless of the conditions at which we will collect images. Step 5 will be responsible to "bring back" to lab conditions any images collected in field.
 
-Being water our target, calibration equation were built using a water bath. 
+Being water our target land cover, calibration equation were built using a water bath. 
 
 PICTURE
 
-To cover the range of temperatures expected at our field sites, the initial and final temperatures used for calibration were of the water was set at 15°C and raised in 0.2 °C increments up to 45°C respectively. Temperature was increased in increments of 0.2 °C (i.e., 155 increments over the range. Water temperature was maintained constant for a 5-minute period at each of the 155 increment. For each increment 2 images were taken and averaged to obtain single raster for each increment. In the following image is visible the sequance of images of the water bath from 15 °C to 45°C for each 0.2°C increment.
+To cover the range of temperatures expected at our field sites, the initial and final temperatures used for calibration were of the water was set at 15°C and raised in 0.2 °C increments up to 45°C respectively. Temperature was increased in increments of 0.2 °C (i.e., 155 increments over the range. Water temperature was maintained constant for a 5-minute period at each of the 155 increment. For each increment 2 images were taken and averaged to obtain single raster for each increment. In the following image is visible the sequence of images of the water bath from 15 °C to 45°C for each 0.2°C increment. A said DJI M2ED return RGB images; we transformed them into grayscale in order to have a single predictor in the radiometric calibration equation (see the wiki page and code "RGBtoGray.R" for the script if you need it).
 
 ![sequence](https://github.com/monviso/Thermal-map-from-low-cost-UAV-camera/assets/58711375/33cef181-10dc-4c56-b309-eca0fcb26cc7)
 
