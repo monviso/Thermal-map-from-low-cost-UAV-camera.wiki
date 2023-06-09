@@ -17,7 +17,7 @@ Each raster was cropped to a 350 x 264 sub-raster to exclude the temperature log
 
 The "rad_cal.csv" file include all the data used to produce the calibration equation for DJI M2ED. Must be underlined the importance of a crosscalibration between water bath temperatures and logger temperatures. The radiometric calibration equation is easily produced through a linear regression here (see the "RC_map.r")
 
-`model<-read.csv("~/rad_cal.csv")'
+<model<-read.csv("~/rad_cal.csv")>
 
 'RC<-lm(bath~gray,data = model)`
 
