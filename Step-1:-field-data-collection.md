@@ -10,7 +10,7 @@ Data collection if field with UAV has been extensively covered in many publicati
 
 ![Figure6 (2)](https://github.com/monviso/Thermal-map-from-low-cost-UAV-camera/assets/58711375/53e6fb6e-c49f-4bdf-a275-4b57c07662d9)
 
-TO correctly apply our method there is the need that water temperature loggers heavenly cover the area of study and are in a sufficient number to be splitted into two subset (see spet 5.). Following the setting we developed for the Semenyih river.
+To correctly apply the method, water temperature loggers must be placed to heavenly cover the area of study in a sufficient number to be split into two subset (see step 5.). Following the setting we developed for the Semenyih river.
 
 
 ![map](https://github.com/monviso/Thermal-map-from-low-cost-UAV-camera/assets/58711375/c2e8b4c6-0c78-4c4b-9717-ebebb032ae7b)
