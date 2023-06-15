@@ -10,8 +10,12 @@ The classification model must be trained (and validated) using a shapefile dataf
 
 
 In GIS environment the shapefile should be structured as follow:
+
 ![wt_table](https://github.com/monviso/Thermal-map-from-low-cost-UAV-camera/assets/58711375/2e09fb75-d36c-495b-b34c-b5b743f86cba)
+
 where the column named "wt" indicate if a particular polygon is watered ("w") or not ("t").
+
+**NOTE**: The classification ca based on both rgb and thermal information, as shown in....., substantially improve the classification performance.
 
 **STEP 4C: wetted area extraction
 
