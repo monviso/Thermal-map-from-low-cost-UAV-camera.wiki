@@ -34,3 +34,11 @@ wet_area(rgb_path, out_path, thermal_path=rgb_path, crop_path=rgb_path, wt_path=
    ref_crs= numeric. projection in EPSG code shared between .tiff and .shp files.
    lat_long= boolean. Inclusion of latitude and longitude in the classification predictors. Default=T
 ```
+
+The function extract for all the pixels within each polygon the R,G,B and thermal (grayscale/raw) values. The pixel values are then divided into a training and validation dataset. The training dataset is used to implement the model
+
+                                                 logit(μ_i )=f(R,G,B)+f(Tk)+f(long,lat)
+
+where the probability of each pixel to be water or non-watered is defined by its R,G,B and thermal characteristic plus its position. The addition of pixel position is an useful predictor in cases where water bodies are spatially well defined in the area of study. This predictor can be removed to reduce computational time if needed. 
+The wet_area funcion produces 3 outputs: 
+
