@@ -41,4 +41,7 @@ The function extract for all the pixels within each polygon the R,G,B and therma
 
 where the probability of each pixel to be water or non-watered is defined by its R,G,B and thermal characteristic plus its position. The addition of pixel position is an useful predictor in cases where water bodies are spatially well defined in the area of study. This predictor can be removed to reduce computational time if needed. 
 The wet_area funcion produces 3 outputs: 
+- Wetted area classification in raster format (geotif), with 1= water pixles, 0= non-watered pixels.
+- Wetted area classification in .shp format (polygon)
+- CSV file with classification performance indicator computed on the validation dataset with number of training pixels (tr_pixel), number of validation pixles (val_pixel), True Positives (Tp), False Negative (Fn), False Positives (Fp), Precision (P), Recall (R), and F1 index
 
